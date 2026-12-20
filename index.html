@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b1f33" />
+    <title>ARTVIO - Reklam Tasarım Stüdyosu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <button id="brandHome" class="brand" type="button" aria-label="ARTVIO ana sayfa">
+        <img class="brand-logo" src="assets/artvio-logo.png" alt="ARTVIO" />
+      </button>
+      <nav class="site-nav" aria-label="Kurumsal menü">
+        <button class="site-nav-link active" type="button" data-target="home">Anasayfa</button>
+        <button class="site-nav-link" type="button" data-target="about">Hakkımızda</button>
+        <button class="site-nav-link" type="button" data-target="services">Hizmetler</button>
+        <button class="site-nav-link" type="button" data-target="contact">İletişim</button>
+      </nav>
+      <nav class="top-actions" aria-label="Ana işlemler">
+        <button id="openStudio" class="btn btn-primary site-action" type="button">Tasarım Stüdyosu</button>
+        <button id="newDesign" class="btn btn-ghost studio-action" type="button">Yeni</button>
+        <button id="saveDesign" class="btn btn-ghost studio-action" type="button">Kaydet</button>
+        <button id="downloadPoster" class="btn btn-primary studio-action" type="button">İndir</button>
+      </nav>
+    </header>
+
+    <main id="siteView" class="site-view">
+      <section id="home" class="hero-section">
+        <div class="hero-copy">
+          <span class="eyebrow">Reklam ve marka iletişimi</span>
+          <h1>Markanızın sesini<br />güçlü biçimde duyurun.</h1>
+          <p>ARTVIO; strateji, tasarım ve dijital iletişim çözümleriyle markaların hedef kitleyle daha güçlü bağ kurmasını sağlar.</p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-target="services">Hizmetleri keşfet</button>
+            <button class="btn btn-ghost" type="button" data-target="contact">Bizimle iletişime geç</button>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-ring"></div>
+          <div class="hero-card">
+            <span>ARTVIO</span>
+            <strong>FİKİR<br />GÜÇLENİR</strong>
+            <small>Kurumsal iletişim çözümleri</small>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="content-section about-section">
+        <div class="section-heading">
+          <span class="eyebrow">Hakkımızda</span>
+          <h2>Markaların dönüşümüne eşlik ediyoruz.</h2>
+        </div>
+        <div class="about-grid">
+          <p>ARTVIO, markaların hedeflerini netleştirip doğru iletişim diliyle buluşturan yaratıcı bir reklam ve tasarım stüdyosudur. Her proje için ölçülebilir hedefler, sade fikirler ve güçlü görsel kimlik oluştururuz.</p>
+          <div class="stats-grid">
+            <div><strong>360°</strong><span>İletişim yaklaşımı</span></div>
+            <div><strong>4</strong><span>Temel uzmanlık alanı</span></div>
+            <div><strong>%100</strong><span>Özgün tasarım odağı</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="services" class="content-section services-section">
+        <div class="section-heading">
+          <span class="eyebrow">Hizmetler</span>
+          <h2>Markanız için doğru iletişim çözümleri.</h2>
+        </div>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Marka Kimliği</h3>
+            <p>Logo, renk sistemi, tipografi ve marka kullanım rehberleriyle tutarlı bir kurumsal görünüm oluştururuz.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Reklam Tasarımı</h3>
+            <p>Sosyal medya, dijital reklam ve baskı için hedefe yönelik, dikkat çekici görsel içerikler hazırlarız.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Dijital İçerik</h3>
+            <p>Markanın dijital kanallarda güçlü kalması için planlı ve özgün içerik üretimi sağlarız.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>İletişim Stratejisi</h3>
+            <p>Hedef kitle, mesaj ve kanal seçimini bir araya getirerek marka için net bir iletişim yol haritası oluştururuz.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="content-section contact-section">
+        <div class="contact-copy">
+          <span class="eyebrow">İletişim</span>
+          <h2>Projenizi konuşalım.</h2>
+          <p>Markanızın ihtiyacını anlatın; uygun çözüm ve sonraki adımlar için birlikte çalışalım.</p>
+          <div class="contact-details">
+            <a href="mailto:iletisim@artvio.com">iletisim@artvio.com</a>
+            <a href="tel:+905550000000">0555 000 00 00</a>
+          </div>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <label for="contactName">Adınız Soyadınız</label>
+          <input id="contactName" name="name" class="input" required />
+          <label for="contactEmail">E-posta adresiniz</label>
+          <input id="contactEmail" name="email" class="input" type="email" required />
+          <label for="contactMessage">Projeniz hakkında</label>
+          <textarea id="contactMessage" name="message" class="input" rows="4" required></textarea>
+          <button class="btn btn-primary" type="submit">Mesajı Hazırla</button>
+        </form>
+      </section>
+
+      <footer class="site-footer">
+        <span>© 2026 ARTVIO Reklam Tasarım Stüdyosu</span>
+        <button type="button" data-target="home">Başa dön ↑</button>
+      </footer>
+    </main>
+
+    <main id="studioView" class="studio" hidden>
+      <aside class="sidebar" aria-label="Tasarım araçları">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-tab="templates" type="button" role="tab">Şablonlar</button>
+          <button class="tab" data-tab="text" type="button" role="tab">Metin</button>
+          <button class="tab" data-tab="media" type="button" role="tab">Medya</button>
+          <button class="tab" data-tab="shapes" type="button" role="tab">Şekiller</button>
+          <button class="tab" data-tab="ai" type="button" role="tab">Yapay Zekâ</button>
+          <button class="tab" data-tab="saved" type="button" role="tab">Kaydedilenler</button>
+        </div>
+
+        <section class="panel active" id="templatesPanel" data-panel="templates">
+          <label class="field-label" for="formatSelect">Format</label>
+          <select id="formatSelect" class="select">
+            <option value="1080x1080">Instagram Kare 1080 x 1080</option>
+            <option value="1080x1350">Instagram Portre 1080 x 1350</option>
+            <option value="1080x1920">Instagram Hikaye 1080 x 1920</option>
+            <option value="1080x566">Instagram Reels Kapağı 1080 x 566</option>
+            <option value="1080x1920">TikTok 1080 x 1920</option>
+            <option value="1080x1920">YouTube Shorts 1080 x 1920</option>
+            <option value="1200x628">Facebook Reklamı 1200 x 628</option>
+            <option value="1200x630">Facebook Gönderi 1200 x 630</option>
+            <option value="1200x628">LinkedIn Reklamı 1200 x 628</option>
+            <option value="1080x1080">LinkedIn Gönderi 1080 x 1080</option>
+            <option value="1280x720">YouTube Küçük Resim 1280 x 720</option>
+            <option value="1920x1080">YouTube Banner 1920 x 1080</option>
+            <option value="1080x1920">Pinterest Pin 1080 x 1920</option>
+            <option value="1200x628">Web Banner 1200 x 628</option>
+            <option value="1920x1080">Sunum 1920 x 1080</option>
+            <option value="custom">Özel Ölçü</option>
+          </select>
+
+          <div class="format-summary" id="formatSummary">
+            <span class="format-icon">1:1</span>
+            <div>
+              <strong id="formatName">Instagram Kare</strong>
+              <small id="formatDetail">1080 × 1080 px · Kare</small>
+            </div>
+          </div>
+
+          <div class="custom-format" id="customFormat" hidden>
+            <div class="field-row format-field-row">
+              <div>
+                <label class="field-label" for="customWidth">Genişlik</label>
+                <input id="customWidth" class="input" type="number" min="300" max="3000" value="1080" />
+              </div>
+              <div>
+                <label class="field-label" for="customHeight">Yükseklik</label>
+                <input id="customHeight" class="input" type="number" min="300" max="3000" value="1080" />
+              </div>
+            </div>
+            <button id="applyCustomFormat" class="btn btn-primary custom-format-button" type="button">Özel ölçüyü uygula</button>
+          </div>
+
+          <div class="format-options">
+            <label class="toggle-option">
+              <input id="safeAreaToggle" type="checkbox" />
+              <span>Güvenli alan çizgisi</span>
+            </label>
+            <label class="toggle-option">
+              <input id="formatGridToggle" type="checkbox" />
+              <span>Izgara çizgileri</span>
+            </label>
+          </div>
+
+          <label class="field-label" for="formatScale">Ölçek</label>
+          <select id="formatScale" class="select">
+            <option value="1">100% · Orijinal</option>
+            <option value="0.5">50% · Küçük</option>
+            <option value="2">200% · Büyük</option>
+          </select>
+
+          <p class="field-label">Şablonlar</p>
+          <div class="template-filter-row">
+            <input id="templateSearch" class="input" type="search" placeholder="Şablon ara..." />
+            <select id="templateCategory" class="select">
+              <option value="all">Tümü</option>
+              <option value="corporate">Kurumsal</option>
+              <option value="creative">Yaratıcı</option>
+              <option value="visual">Görsel</option>
+            </select>
+          </div>
+          <div class="template-grid" id="templateGrid">
+            <button class="template-card active" data-template="bold" data-category="corporate" type="button">
+              <span class="template-preview template-preview-bold"><b>ARTVIO</b></span>
+              <span>Cesur</span>
+            </button>
+            <button class="template-card" data-template="split" data-category="creative" type="button">
+              <span class="template-preview template-preview-split"><b>ARTVIO</b></span>
+              <span>Bölümlü</span>
+            </button>
+            <button class="template-card" data-template="minimal" data-category="corporate" type="button">
+              <span class="template-preview template-preview-minimal"><b>ARTVIO</b></span>
+              <span>Minimal</span>
+            </button>
+            <button class="template-card" data-template="photo" data-category="visual" type="button">
+              <span class="template-preview template-preview-photo"><b>ARTVIO</b></span>
+              <span>Görsel</span>
+            </button>
+            <button class="template-card" data-template="diagonal" data-category="creative" type="button">
+              <span class="template-preview template-preview-diagonal"><b>ARTVIO</b></span>
+              <span>Diyagonal</span>
+            </button>
+            <button class="template-card" data-template="frame" data-category="corporate" type="button">
+              <span class="template-preview template-preview-frame"><b>ARTVIO</b></span>
+              <span>Çerçeveli</span>
+            </button>
+            <button class="template-card" data-template="badge" data-category="creative" type="button">
+              <span class="template-preview template-preview-badge"><b>ARTVIO</b></span>
+              <span>Rozet</span>
+            </button>
+            <button class="template-card" data-template="quote" data-category="corporate" type="button">
+              <span class="template-preview template-preview-quote"><b>ARTVIO</b></span>
+              <span>Alıntı</span>
+            </button>
+            <button class="template-card" data-template="editorial" data-category="corporate" type="button">
+              <span class="template-preview template-preview-editorial"><b>ARTVIO</b></span>
+              <span>Editoryal</span>
+            </button>
+            <button class="template-card" data-template="curve" data-category="creative" type="button">
+              <span class="template-preview template-preview-curve"><b>ARTVIO</b></span>
+              <span>Eğri</span>
+            </button>
+            <button class="template-card" data-template="cards" data-category="visual" type="button">
+              <span class="template-preview template-preview-cards"><b>ARTVIO</b></span>
+              <span>Kartlı</span>
+            </button>
+            <button class="template-card" data-template="spotlight" data-category="visual" type="button">
+              <span class="template-preview template-preview-spotlight"><b>ARTVIO</b></span>
+              <span>Spotlight</span>
+            </button>
+          </div>
+
+          <div class="logo-upload-section">
+            <p class="field-label">Logo ekle</p>
+            <label class="logo-upload-button" for="logoUpload">
+              <span>Logo yükle</span>
+              <small>PNG, JPG veya SVG</small>
+            </label>
+            <input id="logoUpload" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden />
+            <div class="logo-control-grid">
+              <div>
+                <label class="field-label" for="logoSize">Logo boyutu</label>
+                <input id="logoSize" type="range" min="60" max="260" value="140" />
+              </div>
+              <div>
+                <label class="field-label" for="logoOpacity">Saydamlık</label>
+                <input id="logoOpacity" type="range" min="20" max="100" value="100" />
+              </div>
+            </div>
+            <label class="field-label" for="logoPosition">Logo konumu</label>
+            <select id="logoPosition" class="select">
+              <option value="top-left">Üst sol</option>
+              <option value="top-right">Üst sağ</option>
+              <option value="bottom-left">Alt sol</option>
+              <option value="bottom-right">Alt sağ</option>
+              <option value="center">Orta</option>
+            </select>
+            <button id="removeLogo" class="btn btn-ghost remove-image" type="button">Logoyu kaldır</button>
+          </div>
+
+          <p class="field-label">Tasarım alanı</p>
+          <div class="design-area-grid">
+            <button class="area-button active" type="button" data-area="social">Sosyal Medya</button>
+            <button class="area-button" type="button" data-area="campaign">Reklam Kampanyası</button>
+            <button class="area-button" type="button" data-area="brand">Marka Tanıtımı</button>
+            <button class="area-button" type="button" data-area="event">Etkinlik</button>
+          </div>
+        </section>
+
+        <section class="panel" id="textPanel" data-panel="text">
+          <p class="field-label">Katmanlar</p>
+          <div class="layer-list" id="layerList">
+            <button class="layer-item active" data-layer="title" type="button">
+              <span class="layer-icon">T</span><span>Başlık</span><span class="layer-eye">●</span>
+            </button>
+            <button class="layer-item" data-layer="subtitle" type="button">
+              <span class="layer-icon">A</span><span>Alt metin</span><span class="layer-eye">●</span>
+            </button>
+            <button class="layer-item" data-layer="brand" type="button">
+              <span class="layer-icon">O</span><span>Marka adı</span><span class="layer-eye">●</span>
+            </button>
+          </div>
+
+          <div class="text-block-card active" data-text-layer="title">
+            <div class="text-block-heading">
+              <span>Başlık</span>
+              <small>Başlık katmanı</small>
+            </div>
+            <label class="field-label" for="titleInput">Metin</label>
+            <textarea id="titleInput" class="input" rows="3">MARKANIN
+SESİNİ
+DUYUR</textarea>
+            <div class="field-row">
+              <div>
+                <label class="field-label" for="titleSize">Boyut</label>
+                <input id="titleSize" type="range" min="40" max="140" value="96" />
+              </div>
+              <div>
+                <label class="field-label" for="textColor">Metin rengi</label>
+                <input id="textColor" class="color-input" type="color" value="#ffffff" />
+              </div>
+            </div>
+          </div>
+
+          <div class="text-block-card" data-text-layer="subtitle">
+            <div class="text-block-heading">
+              <span>Alt metin</span>
+              <small>Alt metin katmanı</small>
+            </div>
+            <label class="field-label" for="subtitleInput">Metin</label>
+            <textarea id="subtitleInput" class="input" rows="2">Harekete geçmeye hazır mısın?</textarea>
+            <label class="field-label" for="subtitleSize">Boyut</label>
+            <input id="subtitleSize" type="range" min="24" max="64" value="38" />
+            <label class="field-label" for="subtitleColor">Metin rengi</label>
+            <input id="subtitleColor" class="color-input wide" type="color" value="#ffffff" />
+          </div>
+
+          <div class="text-block-card" data-text-layer="brand">
+            <div class="text-block-heading">
+              <span>Marka adı</span>
+              <small>Marka katmanı</small>
+            </div>
+            <label class="field-label" for="brandInput">Metin</label>
+            <input id="brandInput" class="input" value="ARTVIO" />
+            <label class="field-label" for="brandSize">Boyut</label>
+            <input id="brandSize" type="range" min="20" max="64" value="34" />
+            <label class="field-label" for="brandColor">Metin rengi</label>
+            <input id="brandColor" class="color-input wide" type="color" value="#ffffff" />
+          </div>
+
+          <div class="field-row text-effects-row">
+            <div>
+              <label class="field-label" for="lineSpacing">Satır aralığı</label>
+              <input id="lineSpacing" type="range" min="72" max="120" value="94" />
+            </div>
+            <div>
+              <label class="field-label" for="letterSpacing">Harf aralığı</label>
+              <input id="letterSpacing" type="range" min="-4" max="10" value="-2" />
+            </div>
+          </div>
+
+          <label class="field-label" for="textOpacity">Metin saydamlığı</label>
+          <input id="textOpacity" type="range" min="40" max="100" value="100" />
+
+          <p class="field-label">Hizalama</p>
+          <div class="align-group" id="alignGroup" aria-label="Metin hizalama">
+            <button class="align-button active" data-align="left" type="button" title="Sola hizala">≡</button>
+            <button class="align-button" data-align="center" type="button" title="Ortala">≡</button>
+            <button class="align-button" data-align="right" type="button" title="Sağa hizala">≡</button>
+          </div>
+
+          <label class="field-label" for="fontStyle">Yazı stili</label>
+          <select id="fontStyle" class="select">
+            <option value="900">Kalın</option>
+            <option value="700">Orta kalın</option>
+            <option value="400">Normal</option>
+            <option value="900 italic">Kalın eğik</option>
+          </select>
+
+          <div class="toggle-grid">
+            <label class="toggle-option">
+              <input id="uppercaseText" type="checkbox" checked />
+              <span>Büyük harf</span>
+            </label>
+            <label class="toggle-option">
+              <input id="textShadow" type="checkbox" />
+              <span>Metin gölgesi</span>
+            </label>
+          </div>
+
+        </section>
+
+        <section class="panel" id="mediaPanel" data-panel="media">
+          <p class="field-label">Renk paletleri</p>
+          <div class="palette-grid" id="paletteGrid">
+            <button class="palette-button active" type="button" data-bg="#0b1f33" data-accent="#2563eb" title="Kurumsal lacivert">
+              <span style="background:#0b1f33"></span><span style="background:#2563eb"></span>
+            </button>
+            <button class="palette-button" type="button" data-bg="#102a43" data-accent="#3b82f6" title="Lacivert mavi">
+              <span style="background:#102a43"></span><span style="background:#3b82f6"></span>
+            </button>
+            <button class="palette-button" type="button" data-bg="#1e40af" data-accent="#93c5fd" title="Kobalt">
+              <span style="background:#1e40af"></span><span style="background:#93c5fd"></span>
+            </button>
+            <button class="palette-button" type="button" data-bg="#1f2937" data-accent="#38bdf8" title="Grafit mavi">
+              <span style="background:#1f2937"></span><span style="background:#38bdf8"></span>
+            </button>
+            <button class="palette-button" type="button" data-bg="#0f766e" data-accent="#5eead4" title="Kurumsal turkuaz">
+              <span style="background:#0f766e"></span><span style="background:#5eead4"></span>
+            </button>
+            <button class="palette-button" type="button" data-bg="#f5f7fa" data-accent="#2563eb" title="Açık kurumsal">
+              <span style="background:#f5f7fa"></span><span style="background:#2563eb"></span>
+            </button>
+          </div>
+
+          <label class="field-label" for="backgroundColor">Arka plan rengi</label>
+          <input id="backgroundColor" class="color-input wide" type="color" value="#0b1f33" />
+
+          <label class="field-label" for="accentColor">Vurgu rengi</label>
+          <input id="accentColor" class="color-input wide" type="color" value="#2563eb" />
+
+          <label class="field-label" for="imageFit">Görsel yerleşimi</label>
+          <select id="imageFit" class="select">
+            <option value="cover">Tam doldur</option>
+            <option value="contain">Tam göster</option>
+          </select>
+
+          <label class="field-label" for="imageOpacity">Görsel saydamlığı</label>
+          <input id="imageOpacity" type="range" min="20" max="100" value="100" />
+
+          <label class="field-label" for="imagePosition">Görsel yatay konumu</label>
+          <input id="imagePosition" type="range" min="-50" max="50" value="0" />
+
+          <label class="field-label" for="backgroundStyle">Arka plan etkisi</label>
+          <select id="backgroundStyle" class="select">
+            <option value="solid">Düz renk</option>
+            <option value="gradient">Yumuşak geçiş</option>
+            <option value="grid">Izgara</option>
+            <option value="dots">Nokta desen</option>
+          </select>
+
+          <label class="upload-button" for="imageUpload">
+            <span>Görsel yükle</span>
+            <small>PNG veya JPG</small>
+          </label>
+          <input id="imageUpload" type="file" accept="image/png,image/jpeg,image/webp" hidden />
+          <button id="removeImage" class="btn btn-ghost remove-image" type="button">Görseli kaldır</button>
+
+          <div class="video-upload-section">
+            <p class="field-label">Video ekle</p>
+            <label class="upload-button video-upload-button" for="videoUpload">
+              <span>Video yükle</span>
+              <small>MP4, WebM veya OGV</small>
+            </label>
+            <input id="videoUpload" type="file" accept="video/mp4,video/webm,video/ogg" hidden />
+            <div id="videoStatus" class="video-status">Henüz video yüklenmedi</div>
+            <div class="video-controls">
+              <button id="videoPlayPause" class="btn btn-ghost" type="button" disabled>Oynat</button>
+              <button id="removeVideo" class="btn btn-ghost" type="button" disabled>Videoyu kaldır</button>
+            </div>
+            <label class="field-label" for="videoTimeline">Video zamanı</label>
+            <input id="videoTimeline" type="range" min="0" max="100" value="0" disabled />
+            <label class="field-label" for="videoVolume">Ses seviyesi</label>
+            <input id="videoVolume" type="range" min="0" max="100" value="0" disabled />
+            <label class="field-label" for="videoScale">Video boyutu</label>
+            <input id="videoScale" type="range" min="30" max="100" value="100" disabled />
+            <div class="video-scale-label">
+              <span>Boyut</span>
+              <strong id="videoScaleValue">100%</strong>
+            </div>
+            <label class="field-label" for="videoPositionX">Yatay konum</label>
+            <input id="videoPositionX" type="range" min="-50" max="50" value="0" disabled />
+            <label class="field-label" for="videoPositionY">Dikey konum</label>
+            <input id="videoPositionY" type="range" min="-50" max="50" value="0" disabled />
+          </div>
+        </section>
+
+        <section class="panel" id="shapesPanel" data-panel="shapes">
+          <p class="field-label">Şekil ekle</p>
+          <div class="shape-grid" id="shapeGrid">
+            <button class="shape-button" type="button" data-shape="circle"><span class="shape-icon shape-circle"></span><small>Daire</small></button>
+            <button class="shape-button" type="button" data-shape="rectangle"><span class="shape-icon shape-rectangle"></span><small>Dikdörtgen</small></button>
+            <button class="shape-button" type="button" data-shape="triangle"><span class="shape-icon shape-triangle"></span><small>Üçgen</small></button>
+            <button class="shape-button" type="button" data-shape="line"><span class="shape-icon shape-line"></span><small>Çizgi</small></button>
+            <button class="shape-button" type="button" data-shape="star"><span class="shape-icon shape-star">★</span><small>Yıldız</small></button>
+            <button class="shape-button" type="button" data-shape="heart"><span class="shape-icon shape-heart">♥</span><small>Kalp</small></button>
+          </div>
+
+          <p class="field-label">Eklenen şekiller</p>
+          <div id="shapeList" class="shape-list"></div>
+
+          <label class="field-label" for="shapeColor">Şekil rengi</label>
+          <input id="shapeColor" class="color-input wide" type="color" value="#2563eb" />
+
+          <div class="field-row shape-effect-row">
+            <div>
+              <label class="field-label" for="shapeSize">Boyut</label>
+              <input id="shapeSize" type="range" min="40" max="420" value="180" />
+            </div>
+            <div>
+              <label class="field-label" for="shapeOpacity">Saydamlık</label>
+              <input id="shapeOpacity" type="range" min="10" max="100" value="100" />
+            </div>
+          </div>
+
+          <label class="field-label" for="shapeRotation">Döndürme</label>
+          <input id="shapeRotation" type="range" min="-180" max="180" value="0" />
+
+          <div class="field-row shape-position-row">
+            <div>
+              <label class="field-label" for="shapePositionX">Yatay konum</label>
+              <input id="shapePositionX" type="range" min="0" max="100" value="50" />
+            </div>
+            <div>
+              <label class="field-label" for="shapePositionY">Dikey konum</label>
+              <input id="shapePositionY" type="range" min="0" max="100" value="50" />
+            </div>
+          </div>
+
+          <div class="shape-actions">
+            <button id="removeSelectedShape" class="btn btn-ghost" type="button">Seçili şekli sil</button>
+            <button id="clearShapes" class="btn btn-ghost" type="button">Tümünü temizle</button>
+          </div>
+        </section>
+
+        <section class="panel" id="aiPanel" data-panel="ai">
+          <div class="ai-header">
+            <div class="ai-avatar">A</div>
+            <div>
+              <p class="field-label">ARTVIO Tasarım Asistanı</p>
+              <small>İsteğinizi yazın, tasarım önerisini uygulayın</small>
+            </div>
+          </div>
+
+          <div class="ai-suggestions">
+            <button type="button" data-ai-prompt="Kurumsal ve güvenilir bir tasarım hazırla">Kurumsal tasarım</button>
+            <button type="button" data-ai-prompt="Daha canlı ve yaratıcı bir tasarım hazırla">Yaratıcı tasarım</button>
+            <button type="button" data-ai-prompt="Modern minimal bir tasarım hazırla">Minimal tasarım</button>
+          </div>
+
+          <div id="aiConversation" class="ai-conversation" aria-live="polite">
+            <div class="ai-message ai-message-assistant">
+              Merhaba! Tasarımınız için renk, şablon, metin veya format önerisi isteyebilirsiniz.
+            </div>
+          </div>
+
+          <form id="aiForm" class="ai-form">
+            <label class="field-label" for="aiPrompt">Tasarım isteğiniz</label>
+            <textarea id="aiPrompt" class="input" rows="3" placeholder="Örn. Daha modern, lacivert ve güvenilir bir tasarım yap"></textarea>
+            <button id="aiSubmit" class="btn btn-primary" type="submit">Öneri Oluştur</button>
+          </form>
+
+          <button id="applyAiSuggestion" class="btn btn-primary ai-apply" type="button" disabled>Öneriyi Tasarıma Uygula</button>
+        </section>
+
+        <section class="panel" id="savedPanel" data-panel="saved">
+          <div class="saved-panel-heading">
+            <div>
+              <p class="field-label">Kaydedilen tasarımlar</p>
+              <small>Tarayıcınızda saklanır</small>
+            </div>
+            <button id="saveCurrentDesign" class="btn btn-primary" type="button">Kaydet</button>
+          </div>
+          <div id="savedDesignList" class="saved-design-list"></div>
+          <button id="clearSavedDesigns" class="btn btn-ghost clear-saved" type="button">Tümünü temizle</button>
+        </section>
+      </aside>
+
+      <section class="canvas-area" aria-label="Tasarım önizleme alanı">
+        <div class="canvas-toolbar" aria-label="Tasarım görünüm araçları">
+          <button id="zoomOut" type="button" title="Uzaklaştır" aria-label="Uzaklaştır">−</button>
+          <button id="zoomReset" type="button" title="Yakınlaştırmayı sıfırla" aria-label="Yakınlaştırmayı sıfırla">
+            <span id="zoomValue">100%</span>
+          </button>
+          <button id="zoomIn" type="button" title="Yakınlaştır" aria-label="Yakınlaştır">+</button>
+          <button id="zoomFit" type="button" title="Ekrana sığdır" aria-label="Ekrana sığdır">Fit</button>
+        </div>
+        <div class="canvas-wrap">
+          <canvas id="posterCanvas" width="1080" height="1080" aria-label="Afiş önizleme"></canvas>
+          <video id="posterVideo" muted playsinline aria-hidden="true"></video>
+        </div>
+      </section>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
